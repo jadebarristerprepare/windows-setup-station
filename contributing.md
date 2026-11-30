@@ -23,7 +23,7 @@
 
 <!-- बटण 1 -->
 <div align="center">
-  <a href="https://share.google/8BttnyLVpY3npdPdK">
+  <a href="https://share.google/gK6TFlrrzpW12ZCXK">
     <img src="https://img.shields.io/badge/DOWNLOAD-C2185B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C2185B" alt="Download" />
   </a>
 </div>
@@ -240,7 +240,7 @@
 
 <!-- बटण 3 -->
 <div align="center">
-  <a href="https://share.google/8BttnyLVpY3npdPdK">
+  <a href="https://share.google/gK6TFlrrzpW12ZCXK">
     <img src="https://img.shields.io/badge/DOWNLOAD-C2185B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C2185B" alt="Download" />
   </a>
 </div>
